@@ -1,0 +1,136 @@
+state,uf,region,year,mortality_rate_per_1000
+Acre,AC,Norte,2000,31.5
+Acre,AC,Norte,2005,24.6
+Acre,AC,Norte,2010,19.5
+Acre,AC,Norte,2015,16.4
+Acre,AC,Norte,2020,14.5
+Alagoas,AL,Nordeste,2000,51.8
+Alagoas,AL,Nordeste,2005,37.3
+Alagoas,AL,Nordeste,2010,26.9
+Alagoas,AL,Nordeste,2015,20.7
+Alagoas,AL,Nordeste,2020,17.1
+Amapa,AP,Norte,2000,28.3
+Amapa,AP,Norte,2005,22.1
+Amapa,AP,Norte,2010,17.5
+Amapa,AP,Norte,2015,14.7
+Amapa,AP,Norte,2020,13.0
+Amazonas,AM,Norte,2000,30.1
+Amazonas,AM,Norte,2005,23.5
+Amazonas,AM,Norte,2010,18.7
+Amazonas,AM,Norte,2015,15.6
+Amazonas,AM,Norte,2020,13.8
+Bahia,BA,Nordeste,2000,36.4
+Bahia,BA,Nordeste,2005,26.2
+Bahia,BA,Nordeste,2010,18.9
+Bahia,BA,Nordeste,2015,14.6
+Bahia,BA,Nordeste,2020,12.0
+Ceara,CE,Nordeste,2000,33.8
+Ceara,CE,Nordeste,2005,24.3
+Ceara,CE,Nordeste,2010,17.6
+Ceara,CE,Nordeste,2015,13.5
+Ceara,CE,Nordeste,2020,11.2
+Distrito Federal,DF,Centro-Oeste,2000,16.9
+Distrito Federal,DF,Centro-Oeste,2005,13.5
+Distrito Federal,DF,Centro-Oeste,2010,11.3
+Distrito Federal,DF,Centro-Oeste,2015,9.6
+Distrito Federal,DF,Centro-Oeste,2020,8.5
+Espirito Santo,ES,Sudeste,2000,18.5
+Espirito Santo,ES,Sudeste,2005,14.6
+Espirito Santo,ES,Sudeste,2010,12.2
+Espirito Santo,ES,Sudeste,2015,10.7
+Espirito Santo,ES,Sudeste,2020,9.6
+Goias,GO,Centro-Oeste,2000,21.4
+Goias,GO,Centro-Oeste,2005,17.1
+Goias,GO,Centro-Oeste,2010,14.3
+Goias,GO,Centro-Oeste,2015,12.2
+Goias,GO,Centro-Oeste,2020,10.7
+Maranhao,MA,Nordeste,2000,40.2
+Maranhao,MA,Nordeste,2005,28.9
+Maranhao,MA,Nordeste,2010,20.9
+Maranhao,MA,Nordeste,2015,16.1
+Maranhao,MA,Nordeste,2020,13.3
+Mato Grosso,MT,Centro-Oeste,2000,23.5
+Mato Grosso,MT,Centro-Oeste,2005,18.8
+Mato Grosso,MT,Centro-Oeste,2010,15.7
+Mato Grosso,MT,Centro-Oeste,2015,13.4
+Mato Grosso,MT,Centro-Oeste,2020,11.8
+Mato Grosso do Sul,MS,Centro-Oeste,2000,21.8
+Mato Grosso do Sul,MS,Centro-Oeste,2005,17.4
+Mato Grosso do Sul,MS,Centro-Oeste,2010,14.6
+Mato Grosso do Sul,MS,Centro-Oeste,2015,12.4
+Mato Grosso do Sul,MS,Centro-Oeste,2020,10.9
+Minas Gerais,MG,Sudeste,2000,23.5
+Minas Gerais,MG,Sudeste,2005,18.6
+Minas Gerais,MG,Sudeste,2010,15.5
+Minas Gerais,MG,Sudeste,2015,13.6
+Minas Gerais,MG,Sudeste,2020,12.2
+Para,PA,Norte,2000,29.2
+Para,PA,Norte,2005,22.8
+Para,PA,Norte,2010,18.1
+Para,PA,Norte,2015,15.2
+Para,PA,Norte,2020,13.4
+Paraiba,PB,Nordeste,2000,39.7
+Paraiba,PB,Nordeste,2005,28.6
+Paraiba,PB,Nordeste,2010,20.6
+Paraiba,PB,Nordeste,2015,15.9
+Paraiba,PB,Nordeste,2020,13.1
+Parana,PR,Sul,2000,18.5
+Parana,PR,Sul,2005,15.2
+Parana,PR,Sul,2010,13.3
+Parana,PR,Sul,2015,11.7
+Parana,PR,Sul,2020,10.7
+Pernambuco,PE,Nordeste,2000,37.5
+Pernambuco,PE,Nordeste,2005,27.0
+Pernambuco,PE,Nordeste,2010,19.5
+Pernambuco,PE,Nordeste,2015,15.0
+Pernambuco,PE,Nordeste,2020,12.4
+Piaui,PI,Nordeste,2000,34.6
+Piaui,PI,Nordeste,2005,24.9
+Piaui,PI,Nordeste,2010,18.0
+Piaui,PI,Nordeste,2015,13.8
+Piaui,PI,Nordeste,2020,11.4
+Rio de Janeiro,RJ,Sudeste,2000,19.8
+Rio de Janeiro,RJ,Sudeste,2005,15.6
+Rio de Janeiro,RJ,Sudeste,2010,13.1
+Rio de Janeiro,RJ,Sudeste,2015,11.5
+Rio de Janeiro,RJ,Sudeste,2020,10.3
+Rio Grande do Norte,RN,Nordeste,2000,37.2
+Rio Grande do Norte,RN,Nordeste,2005,26.8
+Rio Grande do Norte,RN,Nordeste,2010,19.3
+Rio Grande do Norte,RN,Nordeste,2015,14.9
+Rio Grande do Norte,RN,Nordeste,2020,12.3
+Rio Grande do Sul,RS,Sul,2000,14.7
+Rio Grande do Sul,RS,Sul,2005,12.1
+Rio Grande do Sul,RS,Sul,2010,10.6
+Rio Grande do Sul,RS,Sul,2015,9.3
+Rio Grande do Sul,RS,Sul,2020,8.5
+Rondonia,RO,Norte,2000,27.3
+Rondonia,RO,Norte,2005,21.3
+Rondonia,RO,Norte,2010,16.9
+Rondonia,RO,Norte,2015,14.2
+Rondonia,RO,Norte,2020,12.6
+Roraima,RR,Norte,2000,22.8
+Roraima,RR,Norte,2005,17.8
+Roraima,RR,Norte,2010,14.1
+Roraima,RR,Norte,2015,11.9
+Roraima,RR,Norte,2020,10.5
+Santa Catarina,SC,Sul,2000,14.2
+Santa Catarina,SC,Sul,2005,11.6
+Santa Catarina,SC,Sul,2010,10.2
+Santa Catarina,SC,Sul,2015,8.9
+Santa Catarina,SC,Sul,2020,8.2
+Sao Paulo,SP,Sudeste,2000,16.9
+Sao Paulo,SP,Sudeste,2005,13.4
+Sao Paulo,SP,Sudeste,2010,11.2
+Sao Paulo,SP,Sudeste,2015,9.8
+Sao Paulo,SP,Sudeste,2020,8.8
+Sergipe,SE,Nordeste,2000,38.1
+Sergipe,SE,Nordeste,2005,27.4
+Sergipe,SE,Nordeste,2010,19.8
+Sergipe,SE,Nordeste,2015,15.2
+Sergipe,SE,Nordeste,2020,12.6
+Tocantins,TO,Norte,2000,29.8
+Tocantins,TO,Norte,2005,23.2
+Tocantins,TO,Norte,2010,18.5
+Tocantins,TO,Norte,2015,15.5
+Tocantins,TO,Norte,2020,13.7
