@@ -81,16 +81,7 @@ como_mentir_estatistica/
 
 ## Fontes de Dados Reais
 
-| Fonte | Dados Utilizados | URL |
-|-------|-----------------|-----|
-| IBGE | PIB, IPCA, PNAD | [ibge.gov.br](https://www.ibge.gov.br) |
-| IPEA | Séries macroeconômicas | [ipeadata.gov.br](http://www.ipeadata.gov.br) |
-| DataSUS | Mortalidade, indicadores de saúde | [datasus.saude.gov.br](https://datasus.saude.gov.br) |
-| INEP | IDEB, ENEM | [inep.gov.br](https://www.gov.br/inep) |
-| Portal da Transparência | Gastos públicos federais | [portaltransparencia.gov.br](https://portaltransparencia.gov.br) |
-| Brasil.io | Dados de COVID-19 por município | [brasil.io](https://brasil.io) |
-
-Detalhes completos sobre cada dataset na [documentação de dados](data/README.md).
+Detalhes completos na [documentação de dados](data/README.md).
 
 ---
 

@@ -8,7 +8,7 @@ import os
 import random
 import math
 
-random.seed(42)
+random.seed(1895)
 DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 
 

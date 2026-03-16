@@ -18,7 +18,7 @@ Este diretório contém os datasets utilizados nos notebooks do curso "Como Ment
 
 ### Sobre a natureza dos dados
 
-Os dados neste repositório são **aproximações realistas** baseadas em fontes oficiais brasileiras. Eles foram gerados sinteticamente a partir de valores de referência publicados por IBGE, IPEA, INEP, DataSUS e outras fontes governamentais.
+Os dados neste repositório são **aproximações** geradas para fins didáticos. Então, não use como informação verídica.
 
 **Para análises oficiais, sempre consulte as fontes primárias:**
 - [IBGE](https://www.ibge.gov.br) — PIB, IPCA, PNAD
